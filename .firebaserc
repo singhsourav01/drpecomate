@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "drpecomate"
+  },
+  "targets": {
+    "drpecomate": {
+      "hosting": {
+        "drpecomate": [
+          "drpecomate"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
